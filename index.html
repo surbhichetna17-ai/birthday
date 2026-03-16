@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Tanmayee</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background:#ff9a9e;
+color:white;
+padding-top:100px;
+}
+button{
+padding:15px;
+font-size:18px;
+background:#ff4081;
+color:white;
+border:none;
+border-radius:10px;
+}
+.page{display:none;}
+.active{display:block;}
+</style>
+
+<script>
+function next(id){
+document.getElementById("p1").style.display="none";
+document.getElementById("p2").style.display="none";
+document.getElementById("p3").style.display="none";
+document.getElementById(id).style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="p1" class="active">
+<h1>🎂 Today is special 🎂</h1>
+<p>Because someone amazing was born today</p>
+<button onclick="next('p2')">Open Surprise</button>
+</div>
+
+<div id="p2" class="page">
+<h1>Happy Birthday Tanmayee ✨</h1>
+<p>
+Dear Tanmayee,<br><br>
+Your smile makes everything brighter and your presence makes every moment special.
+</p>
+<button onclick="next('p3')">Final Surprise</button>
+</div>
+
+<div id="p3" class="page">
+<h1>🎉 Surprise 🎉</h1>
+<p>
+Wishing you happiness, success and beautiful memories always.
+</p>
+<h2>Happy Birthday Tanmayee ❤️</h2>
+</div>
+
+</body>
+</html>
